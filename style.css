@@ -3918,3 +3918,32 @@ img {
     transform: translate(var(--x4), var(--y4)) rotate(-2deg);
 }
 
+/* SCROLL DA LISTA DE MÚSICAS */
+#playlist-grid {
+    max-height: 65vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    align-content: start;
+    padding-right: 12px;
+
+    scrollbar-width: thin;
+    scrollbar-color: rgba(174, 187, 199, .45) transparent;
+}
+
+/* Barra de rolagem para Chrome e Edge */
+#playlist-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+#playlist-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#playlist-grid::-webkit-scrollbar-thumb {
+    background: rgba(174, 187, 199, .35);
+    border-radius: 10px;
+}
+
+#playlist-grid::-webkit-scrollbar-thumb:hover {
+    background: rgba(174, 187, 199, .65);
+}

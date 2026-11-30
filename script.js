@@ -92,7 +92,8 @@ const VERTICAL_SCROLL_AREAS = [
     ".relations-grid",
     ".spells-list-column",
     ".spell-details-panel",
-    ".journal-paper-content"
+    ".journal-paper-content",
+    "#playlist-grid"
 ].join(", ");
 
 /** Chave do localStorage com a posição do player flutuante. */

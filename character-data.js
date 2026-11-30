@@ -508,7 +508,9 @@ const character = {
             album: "Transistor Original Soundtrack",
             audio: "assets/music/01-The Spine.mp3",
             cover: "assets/images/covers/01.png",
-            description: ""
+            description: `Dormir de estômago vazio, pensando não merecer nada.
+                Acordar sozinho, sem motivações, e saber que o dia seguinte seria igual.
+                Talvez ele estivesse perto de enlouquecer.`
         },
         {
             title: "02 - CHOSEN ANEW",
@@ -516,7 +518,9 @@ const character = {
             album: "OFF Original Soundtrack (2025)",
             audio: "assets/music/02-CHOSEN ANEW.mp3",
             cover: "assets/images/covers/02.png",
-            description: ""
+            description: `Raiva e Solitude escondidas atrás de um sorriso fácil.
+                Ser charmoso torna o tratamento diferente, apesar de ainda ser ruim.
+                E ele sabe como pode ser ruim.`
         },
         {
             title: "03 - Bewitching Eyes",
@@ -524,7 +528,8 @@ const character = {
             album: "Hades II Original Soundtrack",
             audio: "assets/music/03-Bewitching Eyes.mp3",
             cover: "assets/images/covers/03.png",
-            description: ""
+            description: `Olhos oblíquos, sorriso dissimulado.
+                O que for preciso para encantar os outros.`
         },
         {
             title: "04 - Why",
@@ -532,7 +537,8 @@ const character = {
             album: "Lies of P Original Soundtrack",
             audio: "assets/music/04-Why.mp3",
             cover: "assets/images/covers/04.png",
-            description: ""
+            description: `Dias chuvosos e calmos pela encosta, sentar-se a beira da praia.
+                Era o pouco que valia a pena. `
         },
         {
             title: "05 - Aqua's Dance (Nohr)",
@@ -540,7 +546,8 @@ const character = {
             album: "Fire Emblem Conquest Cover",
             audio: "assets/music/05-Aqua's Dance.mp3",
             cover: "assets/images/covers/05.png",
-            description: ""
+            description: `Os festivais, danças, rencontros, amores...
+                O coração batendo forte, as noites em que sua ancestralidade não importava.`
         },
         {
             title: "06 - Playing In The Sun",
@@ -548,7 +555,8 @@ const character = {
             album: "LAIKA: Aged Through Blood (Original Soundtrack)",
             audio: "assets/music/06-Playing In The Sun.mp3",
             cover: "assets/images/covers/06.png",
-            description: ""
+            description: `Tudo isso deixado para trás agora.
+                O futuro tem que ser melhor do que isso. Iluminado pelo novo sol.`
         },
         {
             title: "07 - My Moon My Man",
@@ -556,7 +564,25 @@ const character = {
             album: "",
             audio: "assets/music/07-My Moon My Man.mp3",
             cover: "assets/images/covers/07.png",
-            description: ""
+            description: `A Lua é carta que lhe acolhe, indicando como tudo ainda está oculto.
+                ... Talvez nem tudo.`
+        },
+        {
+            title: "08 - Scarlet Forest",
+            artist: "Toby Fox, Trevor Alan Gomes",
+            album: "DELTARUNE Piano Collections, Vol. 1",
+            audio: "assets/music/08-Scarlet Forest.mp3",
+            cover: "assets/images/covers/08.png",
+            description: `Dias ensolarados em seu novo lar.
+                Andar pela rua sem se preocupar. Quem diria que chegaria tão longe?`
+        },
+        {
+            title: "09 - Out of Bounds",
+            artist: "Tsuneo Imahori",
+            album: "Cyberpunk: Edgerunners 2 (Original Series Score)",
+            audio: "assets/music/09-Out of Bounds.mp3",
+            cover: "assets/images/covers/09.png",
+            description: "Dia 1 de um novo futuro."
         }
     ]
 };
